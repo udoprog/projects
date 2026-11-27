@@ -228,3 +228,6 @@ url = "https://github.com/udoprog/yew-e2e"
 
 [repo."~/repo/territory"]
 url = "https://github.com/udoprog/territory"
+
+[repo."~/repo/army"]
+url = "https://github.com/udoprog/army"
