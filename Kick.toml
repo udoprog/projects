@@ -4,13 +4,6 @@ authors = ["John-John Tedro <udoprog@tedro.se>"]
 documentation = "{{docs_rs}}/{{package.name}}"
 readme_badges = ["+build"]
 
-[actions.latest]
-"actions/checkout" = "v7"
-"actions/download-artifact" = "v8"
-"actions/upload-artifact" = "v7"
-"actions/cache" = "v6"
-"actions/deploy-pages" = "v5"
-
 [actions.deny]
 "actions-rs/cargo" = "Using `run` is less verbose and faster"
 "actions-rs/toolchain" = "Using `run` is less verbose and faster"
