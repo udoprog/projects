@@ -231,3 +231,45 @@ url = "https://github.com/udoprog/territory"
 
 [repo."~/repo/army"]
 url = "https://github.com/udoprog/army"
+
+[repo."~/repo/actions"]
+url = "https://github.com/udoprog/actions.git"
+
+[repo."~/repo/aoc"]
+url = "https://github.com/udoprog/aoc"
+
+[repo."~/repo/characterize"]
+url = "https://github.com/udoprog/characterize.git"
+
+[repo."~/repo/docular"]
+url = "https://github.com/udoprog/docular"
+
+[repo."~/repo/evalite"]
+url = "https://github.com/udoprog/evalite.git"
+
+[repo."~/repo/family"]
+url = "https://github.com/udoprog/family"
+
+[repo."~/repo/kanban"]
+url = "https://github.com/udoprog/kanban"
+
+[repo."~/repo/koine"]
+url = "https://github.com/udoprog/koine"
+
+[repo."~/repo/livemix"]
+url = "https://github.com/udoprog/livemix"
+
+[repo."~/repo/mafia"]
+url = "https://github.com/udoprog/mafia"
+
+[repo."~/repo/phrasebook"]
+url = "https://github.com/udoprog/phrasebook"
+
+[repo."~/repo/sockel"]
+url = "https://github.com/udoprog/sockel"
+
+[repo."~/repo/trug"]
+url = "https://github.com/udoprog/trug"
+
+[repo."~/repo/watchword"]
+url = "https://github.com/udoprog/watchword"
