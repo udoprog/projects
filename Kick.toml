@@ -240,9 +240,6 @@ url = "https://github.com/udoprog/docular"
 [repo."~/repo/evalite"]
 url = "https://github.com/udoprog/evalite.git"
 
-[repo."~/repo/family"]
-url = "https://github.com/udoprog/family"
-
 [repo."~/repo/kanban"]
 url = "https://github.com/udoprog/kanban"
 
