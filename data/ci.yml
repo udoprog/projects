@@ -14,22 +14,30 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: dtolnay/rust-toolchain@stable
-    - run: cargo test --workspace --all-targets
-    - run: cargo test --workspace --doc
+    - run: cargo test --workspace --all-targets --all-features
+    - run: cargo test --workspace --doc --all-features
+
+  features:
+    steps:
+    - uses: actions/checkout@v7
+    - uses: dtolnay/rust-toolchain@stable
+    - run: cargo build --lib
+    - run: cargo build --lib --no-default-features
+    - run: cargo build --lib --all-features
 
   msrv:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: dtolnay/rust-toolchain@{{rust_versions.edition_2021}}
-    - run: cargo build --workspace --all-targets
+    - run: cargo build --lib --all-features
 
   clippy:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: dtolnay/rust-toolchain@{{rust_versions.rustc}}
       with:
         components: clippy
@@ -38,7 +46,7 @@ jobs:
   rustfmt:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: dtolnay/rust-toolchain@stable
       with:
         components: rustfmt
