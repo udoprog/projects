@@ -219,9 +219,6 @@ url = "https://github.com/udoprog/yew-e2e"
 [repo."territory"]
 url = "https://github.com/udoprog/territory"
 
-[repo."army"]
-url = "https://github.com/udoprog/army"
-
 [repo."actions"]
 url = "https://github.com/udoprog/actions.git"
 
