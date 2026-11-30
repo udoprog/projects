@@ -231,9 +231,6 @@ url = "https://github.com/udoprog/koine"
 [repo."livemix"]
 url = "https://github.com/udoprog/livemix"
 
-[repo."mafia"]
-url = "https://github.com/udoprog/mafia"
-
 [repo."phrasebook"]
 url = "https://github.com/udoprog/phrasebook"
 
