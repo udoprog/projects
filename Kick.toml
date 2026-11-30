@@ -159,9 +159,6 @@ url = "https://github.com/udoprog/uniset"
 [repo."audio"]
 url = "https://github.com/udoprog/audio"
 
-[repo."markerpen"]
-url = "https://github.com/udoprog/markerpen"
-
 [repo."hodoku"]
 url = "https://github.com/udoprog/hodoku"
 
