@@ -228,9 +228,6 @@ url = "https://github.com/udoprog/aoc"
 [repo."evalite"]
 url = "https://github.com/udoprog/evalite.git"
 
-[repo."kanban"]
-url = "https://github.com/udoprog/kanban"
-
 [repo."koine"]
 url = "https://github.com/udoprog/koine"
 
