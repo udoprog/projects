@@ -228,9 +228,6 @@ url = "https://github.com/udoprog/actions.git"
 [repo."~/repo/aoc"]
 url = "https://github.com/udoprog/aoc"
 
-[repo."~/repo/characterize"]
-url = "https://github.com/udoprog/characterize.git"
-
 [repo."~/repo/docular"]
 url = "https://github.com/udoprog/docular"
 
