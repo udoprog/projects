@@ -64,11 +64,11 @@ href = "https://discord.gg/v5AeNkT"
 height = "{{badge_height}}"
 enabled = false
 
-[repo."~/repo/aiocp"]
+[repo."aiocp"]
 url = "https://github.com/udoprog/aiocp"
 name = "iocp"
 
-[repo."~/repo/OxidizeBot"]
+[repo."OxidizeBot"]
 url = "https://github.com/udoprog/OxidizeBot"
 lib = "data/OxidizeBot.lib.md"
 readme = "data/OxidizeBot.readme.md"
@@ -76,7 +76,7 @@ lib_badges = ["-docs.rs", "-crates.io", "+discord"]
 readme_badges = ["-docs.rs", "-crates.io", "+discord"]
 variables = { badge_height = 24 }
 
-[repo."~/repo/OxidizeBot".upgrade]
+[repo."OxidizeBot".upgrade]
 exclude = [
     # web component has multiple dependencies on sled
     "sled",
@@ -86,174 +86,174 @@ exclude = [
     "libsqlite3-sys"
 ]
 
-[repo."~/repo/rune"]
+[repo."rune"]
 url = "https://github.com/rune-rs/rune"
 lib = "data/rune.lib.md"
 readme = "data/rune.readme.md"
 lib_badges = ["+discord"]
 readme_badges = ["+discord"]
 
-[repo."~/repo/xmlparser"]
+[repo."xmlparser"]
 url = "https://github.com/RazrFalcon/xmlparser"
 branch = "master"
 variables = { branch = "master" }
 workflows.ci = { branch = "master" }
 
-[repo."~/repo/fixed-map"]
+[repo."fixed-map"]
 url = "https://github.com/udoprog/fixed-map"
 
-[repo."~/repo/genco"]
+[repo."genco"]
 url = "https://github.com/udoprog/genco"
 
-[repo."~/repo/relative-path"]
+[repo."relative-path"]
 url = "https://github.com/udoprog/relative-path"
 
-[repo."~/repo/leaky-bucket"]
+[repo."leaky-bucket"]
 url = "https://github.com/udoprog/leaky-bucket"
 
-[repo."~/repo/serde-hashkey"]
+[repo."serde-hashkey"]
 url = "https://github.com/udoprog/serde-hashkey"
 
-[repo."~/repo/musli"]
+[repo."musli"]
 url = "https://github.com/udoprog/musli"
 
-[repo."~/repo/unsync"]
+[repo."unsync"]
 url = "https://github.com/udoprog/unsync"
 
-[repo."~/repo/unicycle"]
+[repo."unicycle"]
 url = "https://github.com/udoprog/unicycle"
 
-[repo."~/repo/checkers"]
+[repo."checkers"]
 url = "https://github.com/udoprog/checkers"
 
-[repo."~/repo/async-oauth2"]
+[repo."async-oauth2"]
 url = "https://github.com/udoprog/async-oauth2"
 
-[repo."~/repo/argwerk"]
+[repo."argwerk"]
 url = "https://github.com/udoprog/argwerk"
 
-[repo."~/repo/selectme"]
+[repo."selectme"]
 url = "https://github.com/udoprog/selectme"
 
-[repo."~/repo/syntree"]
+[repo."syntree"]
 url = "https://github.com/udoprog/syntree"
 
-[repo."~/repo/anything"]
+[repo."anything"]
 url = "https://github.com/udoprog/anything"
 
-[repo."~/repo/bittle"]
+[repo."bittle"]
 url = "https://github.com/udoprog/bittle"
 
-[repo."~/repo/quickcfg"]
+[repo."quickcfg"]
 url = "https://github.com/udoprog/quickcfg"
 
-[repo."~/repo/async-fuse"]
+[repo."async-fuse"]
 url = "https://github.com/udoprog/async-fuse"
 
-[repo."~/repo/async-injector"]
+[repo."async-injector"]
 url = "https://github.com/udoprog/async-injector"
 
-[repo."~/repo/uniset"]
+[repo."uniset"]
 url = "https://github.com/udoprog/uniset"
 
-[repo."~/repo/audio"]
+[repo."audio"]
 url = "https://github.com/udoprog/audio"
 
-[repo."~/repo/markerpen"]
+[repo."markerpen"]
 url = "https://github.com/udoprog/markerpen"
 
-[repo."~/repo/hodoku"]
+[repo."hodoku"]
 url = "https://github.com/udoprog/hodoku"
 
-[repo."~/repo/ptscan"]
+[repo."ptscan"]
 url = "https://github.com/udoprog/ptscan"
 
-[repo."~/repo/fixed-vec-deque"]
+[repo."fixed-vec-deque"]
 url = "https://github.com/udoprog/fixed-vec-deque"
 
-[repo."~/repo/sieve-rs"]
+[repo."sieve-rs"]
 url = "https://github.com/udoprog/sieve-rs"
 
-[repo."~/repo/track"]
+[repo."track"]
 url = "https://github.com/udoprog/track"
 
-[repo."~/repo/sqll"]
+[repo."sqll"]
 url = "https://github.com/udoprog/sqll"
 
-[repo."~/repo/gorilla"]
+[repo."gorilla"]
 url = "https://github.com/udoprog/gorilla"
 
-[repo."~/repo/kick"]
+[repo."kick"]
 url = "https://github.com/udoprog/kick"
 
-[repo."~/repo/nondestructive"]
+[repo."nondestructive"]
 url = "https://github.com/udoprog/nondestructive"
 
-[repo."~/repo/jpv"]
+[repo."jpv"]
 url = "https://github.com/udoprog/jpv"
 
-[repo."~/repo/borrowme"]
+[repo."borrowme"]
 url = "https://github.com/udoprog/borrowme"
 
-[repo."~/repo/tokio-dbus"]
+[repo."tokio-dbus"]
 url = "https://github.com/udoprog/tokio-dbus"
 
-[repo."~/repo/winctx"]
+[repo."winctx"]
 url = "https://github.com/udoprog/winctx"
 
-[repo."~/repo/unlock"]
+[repo."unlock"]
 url = "https://github.com/udoprog/unlock"
 
-[repo."~/repo/wolo"]
+[repo."wolo"]
 url = "https://github.com/udoprog/wolo"
 
-[repo."~/repo/mediavert"]
+[repo."mediavert"]
 url = "https://github.com/udoprog/mediavert"
 
-[repo."~/repo/mumbler"]
+[repo."mumbler"]
 url = "https://github.com/udoprog/mumbler"
 
-[repo."~/repo/yew-e2e"]
+[repo."yew-e2e"]
 url = "https://github.com/udoprog/yew-e2e"
 
-[repo."~/repo/territory"]
+[repo."territory"]
 url = "https://github.com/udoprog/territory"
 
-[repo."~/repo/army"]
+[repo."army"]
 url = "https://github.com/udoprog/army"
 
-[repo."~/repo/actions"]
+[repo."actions"]
 url = "https://github.com/udoprog/actions.git"
 
-[repo."~/repo/aoc"]
+[repo."aoc"]
 url = "https://github.com/udoprog/aoc"
 
-[repo."~/repo/evalite"]
+[repo."evalite"]
 url = "https://github.com/udoprog/evalite.git"
 
-[repo."~/repo/kanban"]
+[repo."kanban"]
 url = "https://github.com/udoprog/kanban"
 
-[repo."~/repo/koine"]
+[repo."koine"]
 url = "https://github.com/udoprog/koine"
 
-[repo."~/repo/livemix"]
+[repo."livemix"]
 url = "https://github.com/udoprog/livemix"
 
-[repo."~/repo/mafia"]
+[repo."mafia"]
 url = "https://github.com/udoprog/mafia"
 
-[repo."~/repo/phrasebook"]
+[repo."phrasebook"]
 url = "https://github.com/udoprog/phrasebook"
 
-[repo."~/repo/sockel"]
+[repo."sockel"]
 url = "https://github.com/udoprog/sockel"
 
-[repo."~/repo/trug"]
+[repo."trug"]
 url = "https://github.com/udoprog/trug"
 
-[repo."~/repo/watchword"]
+[repo."watchword"]
 url = "https://github.com/udoprog/watchword"
 
-[repo."~/repo/reinstallme"]
+[repo."reinstallme"]
 url = "https://github.com/udoprog/installme"
