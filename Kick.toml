@@ -238,4 +238,4 @@ url = "https://github.com/udoprog/trug"
 url = "https://github.com/udoprog/watchword"
 
 [repo."reinstallme"]
-url = "https://github.com/udoprog/installme"
+url = "https://github.com/udoprog/reinstallme"
