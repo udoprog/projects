@@ -10,6 +10,10 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  RUSTFLAGS: -D warnings
+  RUSTDOCFLAGS: -D warnings
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -31,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
-    - uses: dtolnay/rust-toolchain@{{rust_versions.edition_2021}}
+    - uses: dtolnay/rust-toolchain@{{rust_versions.rustc}}
     - run: cargo build --lib --all-features
 
   clippy:
@@ -41,7 +45,7 @@ jobs:
     - uses: dtolnay/rust-toolchain@{{rust_versions.rustc}}
       with:
         components: clippy
-    - run: cargo clippy --workspace --all-features --all-targets -- -D warnings
+    - run: cargo clippy --workspace --all-features --all-targets
 
   rustfmt:
     runs-on: ubuntu-latest
