@@ -245,3 +245,6 @@ url = "https://github.com/udoprog/stuva"
 
 [repo.kolli]
 url = "https://github.com/udoprog/kolli.git"
+
+[repo.because]
+url = "https://github.com/udoprog/because.git"
