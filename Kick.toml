@@ -217,7 +217,7 @@ url = "https://github.com/udoprog/yew-e2e"
 url = "https://github.com/udoprog/territory"
 
 [repo."evalite"]
-url = "https://github.com/udoprog/evalite.git"
+url = "https://github.com/udoprog/evalite"
 
 [repo."koine"]
 url = "https://github.com/udoprog/koine"
