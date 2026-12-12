@@ -239,3 +239,6 @@ url = "https://github.com/udoprog/watchword"
 
 [repo."reinstallme"]
 url = "https://github.com/udoprog/reinstallme"
+
+[repo.stuva]
+url = "https://github.com/udoprog/stuva"
