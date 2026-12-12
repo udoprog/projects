@@ -244,7 +244,7 @@ url = "https://github.com/udoprog/reinstallme"
 url = "https://github.com/udoprog/stuva"
 
 [repo.kolli]
-url = "https://github.com/udoprog/kolli.git"
+url = "https://github.com/udoprog/kolli"
 
 [repo.because]
 url = "https://github.com/udoprog/because"
