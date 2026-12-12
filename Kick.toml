@@ -242,3 +242,6 @@ url = "https://github.com/udoprog/reinstallme"
 
 [repo.stuva]
 url = "https://github.com/udoprog/stuva"
+
+[repo.kolli]
+url = "https://github.com/udoprog/kolli.git"
