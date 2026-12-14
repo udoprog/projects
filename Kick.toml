@@ -50,14 +50,6 @@ href = "{{docs_rs}}/{{package.name}}"
 height = "{{badge_height}}"
 
 [[badges]]
-id = "site"
-alt = "site"
-if = "package.homepage and package.homepage != package.repository"
-src = "https://img.shields.io/badge/site-{{package.name | dash_escape}}-{{colors.site}}?style=for-the-badge"
-href = "{{package.homepage}}"
-height = "{{badge_height}}"
-
-[[badges]]
 id = "build"
 alt = "build status"
 src = "https://img.shields.io/github/actions/workflow/status/{{package.repo}}/ci.yml?branch={{branch}}&style=for-the-badge"
@@ -72,6 +64,22 @@ src = "https://img.shields.io/discord/558644981137670144.svg?logo=discord&style=
 href = "https://discord.gg/v5AeNkT"
 height = "{{badge_height}}"
 enabled = false
+
+[[badges]]
+id = "site"
+alt = "site"
+if = "package.homepage and package.homepage != package.repository"
+src = "https://img.shields.io/badge/site-{{package.name | dash_escape}}-{{colors.site}}?style=for-the-badge"
+href = "{{package.homepage}}"
+height = "{{badge_height}}"
+
+[[badge]]
+id = "manual"
+alt = "manual"
+if = "package.documentation and package.documentation != package.repository"
+src = "https://img.shields.io/badge/manual-kick-b7410e?style=for-the-badge&logo=mdbook&logoColor=white"
+href = "https://udoprog.github.io/kick/#/manual/"
+height = "{{badge_height}}"
 
 [repo."aiocp"]
 url = "https://github.com/udoprog/aiocp"
