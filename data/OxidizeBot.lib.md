@@ -1,8 +1,8 @@
 <img src="https://raw.githubusercontent.com/udoprog/OxidizeBot/main/bot/res/icon48.png" title="Oxidize Bot">
 <br>
-{{#each badges}}
-{{literal this.html}}
-{{/each}}
+{% for badge in badges %}
+{{badge.html}}
+{% endfor %}
 <br>
 <a href="https://setbac.tv/" rel="nofollow">Site 🌐</a>
 &ndash;
@@ -13,10 +13,10 @@
 
 {{package.description}}
 
-{{#if body}}
+{% if body %}
 
 <br>
 
-{{literal header_marker~}}
-{{literal body}}
-{{/if}}
+{{header_marker -}}
+{{body}}
+{% endif %}

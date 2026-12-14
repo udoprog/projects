@@ -1,3 +1,4 @@
+kick = "1.0"
 branch = "main"
 license = "MIT OR Apache-2.0"
 authors = ["John-John Tedro <udoprog@tedro.se>"]
@@ -30,7 +31,7 @@ pattern = "//!\\s+[a-z-]+\\s*=\\s*.+(?P<version>[0-9]+\\.[0-9]+\\.[0-9]+).+"
 
 [[badges]]
 alt = "github"
-src = "https://img.shields.io/badge/github-{{dash_escape package.repo}}-{{colors.github}}?style=for-the-badge&logo=github"
+src = "https://img.shields.io/badge/github-{{package.repo | dash_escape}}-{{colors.github}}?style=for-the-badge&logo=github"
 href = "{{github}}/{{package.repo}}"
 height = "{{badge_height}}"
 
@@ -44,7 +45,7 @@ height = "{{badge_height}}"
 [[badges]]
 id = "docs.rs"
 alt = "docs.rs"
-src = "https://img.shields.io/badge/docs.rs-{{dash_escape package.name}}-{{colors.docs_rs}}?style=for-the-badge&logoColor=white&logo={{docs_rs_image}}"
+src = "https://img.shields.io/badge/docs.rs-{{package.name | dash_escape}}-{{colors.docs_rs}}?style=for-the-badge&logoColor=white&logo={{docs_rs_image}}"
 href = "{{docs_rs}}/{{package.name}}"
 height = "{{badge_height}}"
 

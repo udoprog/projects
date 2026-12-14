@@ -6,16 +6,16 @@
 
 # {{package.name}}
 
-{{#each badges}}
-{{literal this.html}}
-{{/each}}
+{% for badge in badges %}
+{{badge.html}}
+{% endfor %}
 <br>
 <br>
 
 {{package.description}}
-{{#if body}}
+{% if body %}
 
 <br>
 
-{{literal body}}
-{{/if}}
+{{body}}
+{% endif %}

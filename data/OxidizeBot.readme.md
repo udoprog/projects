@@ -7,16 +7,16 @@
 <a href="https://setbac.tv/help" rel="nofollow">Command Help ❓</a>
 
 # {{package.name}}
-{{#each badges}}
-{{literal this.markdown}}
-{{/each}}
+{% for badge in badges %}
+{{badge.markdown}}
+{% endfor %}
 
 {{package.description}}
 
-{{#if body}}
+{% if body %}
 
 <br>
 
-{{literal header_marker~}}
-{{literal body}}
-{{/if}}
+{{header_marker -}}
+{{body}}
+{% endif %}

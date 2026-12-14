@@ -1,13 +1,13 @@
 <img alt="rune logo" src="https://raw.githubusercontent.com/rune-rs/rune/main/assets/icon.png" />
 <br>
-{{#each badges}}
-{{literal this.html}}
-{{/each}}
+{% for badge in badges %}
+{{badge.html}}
+{% endfor %}
 <br>
-{{#if package.rust_version}}
+{% if package.rust_version %}
 Minimum support: Rust <b>{{package.rust_version}}+</b>.
 <br>
-{{/if}}
+{% endif %}
 <br>
 <a href="https://rune-rs.github.io"><b>Visit the site 🌐</b></a>
 &mdash;
@@ -16,10 +16,10 @@ Minimum support: Rust <b>{{package.rust_version}}+</b>.
 <br>
 
 {{package.description}}
-{{#if body}}
+{% if body %}
 
 <br>
 
-{{literal header_marker~}}
-{{literal body}}
-{{/if}}
+{{header_marker -}}
+{{body}}
+{% endif %}
